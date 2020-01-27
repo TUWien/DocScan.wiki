@@ -6,7 +6,9 @@ The preview does not change its layout
 ## Imaging Modi
 You can switch between _Manual_ mode and _Automatic_ mode (previously named series mode). 
 <p align="center">
+<kbd>
     <img src="img/camera_preview.jpg" width="360">
+</kbd>
     <img src="img/camera_preview_auto.jpg" width="360">
 </p>
 
